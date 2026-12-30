@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/banner.svg" width="100%" alt="Renato Kenji Sugaki, desenvolvedor back-end. Ilustração de um samurai diante de um sol vermelho, com uma carpa koi nadando em água preta." />
+  <img src="./assets/banner.svg" width="100%" alt="Renato Kenji Sugaki, desenvolvedor back-end. Ilustração de um samurai diante de um sol vermelho, com carpas koi nadando em água preta." />
 </p>
 
 Me chamo Renato Kenji, sou desenvolvedor back-end formado em Análise e Desenvolvimento de Sistemas pela FIAP. Desenvolvo em Java, C#, Python e SQL.
@@ -32,7 +32,7 @@ Me chamo Renato Kenji, sou desenvolvedor back-end formado em Análise e Desenvol
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/renatosgk/renatosgk/output/snake-dark.svg" />
-    <img src="https://raw.githubusercontent.com/renatosgk/renatosgk/output/snake.svg" width="100%" alt="Animação da cobrinha percorrendo o gráfico de contribuições" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/renatosgk/renatosgk/output/sakura-dark.svg" />
+    <img src="https://raw.githubusercontent.com/renatosgk/renatosgk/output/sakura.svg" width="100%" alt="Galho de cerejeira: cada flor é um dia com contribuição no último ano" />
   </picture>
 </p>
