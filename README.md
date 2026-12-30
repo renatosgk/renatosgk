@@ -1,43 +1,38 @@
-# Renato Kenji Sugaki
-<img src="https://github.com/abdoachhoubi/abdoachhoubi/blob/main/gifs/Hi.gif" width="30"> Seja Bem-Vindo!!
----
-**`Desenvolvedor back-end`**
-
-Me chamo Renato Kenji, tenho 23 anos, cursando Análise e Desenvolvimento de Sistemas na FIAP.
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?color=6aa0f8&size=25&center=true&vCenter=true&width=650&lines=Olá%2C+eu+sou+Renato+Kenji+Sugaki!;Desenvolvedor+Back+End;Java+%7C+Spring+%7C+Python+%7C+SQL;Sempre+evoluindo+na+carreira+dev!" />
+  <img src="./assets/banner.svg" width="100%" alt="Renato Kenji Sugaki, desenvolvedor back-end. Ilustração de um samurai diante de um sol vermelho, com uma carpa koi nadando em água preta." />
 </p>
 
----
+Me chamo Renato Kenji, sou desenvolvedor back-end formado em Análise e Desenvolvimento de Sistemas pela FIAP. Desenvolvo em Java, C#, Python e SQL.
 
-### Linguagens e Tecnologias
+> **鯉の滝登り** · *koi no takinobori*, "a carpa que sobe a cachoeira". Na lenda, a que chega ao topo vira dragão.
+
+<br>
+
+## 技 &nbsp;Tecnologias
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=java,spring,html,css,js,mysql,py,postman,git,github,idea,vscode&theme=dark" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/tecnologias-dark.svg" />
+    <img src="./assets/tecnologias-light.svg" width="100%" alt="Java, Spring, C#, .NET, Python, MySQL, Azure, Airflow, Databricks, JavaScript, HTML, CSS, Git, GitHub, Postman, IntelliJ e VS Code" />
+  </picture>
 </p>
 
----
+<br>
 
-### ESTATÍSTICAS
-<p>
-    <img
-        align = "left"
-        alt = "GitHub Stats"
-        height = 200
-        style = "padding-right: 10px;"
-        src="https://github-readme-stats.vercel.app/api?username=renatosgk&show_icons=true&theme=dracula&include_all_commits=false&locale=pt-br"
-    />
+## 数 &nbsp;Estatísticas
 
-<img
-    align = "left"
-    alt = "GitHub Stats"
-    height = 200
-    style = "padding-right: 10px;"
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=renatosgk&theme=dracula&layout=compact&custom_title=Tecnologias&langs_count=7"
-/>
+<p align="center">
+  <img height="180" alt="Estatísticas do GitHub" src="https://github-readme-stats.vercel.app/api?username=renatosgk&show_icons=true&locale=pt-br&bg_color=0f0f10&title_color=ffffff&text_color=e9e9e6&icon_color=c8102e&ring_color=c8102e&border_color=0f0f10&border_radius=6" />
+  <img height="180" alt="Linguagens mais usadas" src="https://github-readme-stats.vercel.app/api/top-langs/?username=renatosgk&layout=compact&custom_title=Tecnologias&langs_count=7&bg_color=0f0f10&title_color=ffffff&text_color=e9e9e6&border_color=0f0f10&border_radius=6" />
 </p>
 
-###
+<br>
 
-<img src="https://raw.githubusercontent.com/renatosgk/renatosgk/output/snake.svg" alt="Snake animation" />
+## 道 &nbsp;Contribuições
 
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/renatosgk/renatosgk/output/snake-dark.svg" />
+    <img src="https://raw.githubusercontent.com/renatosgk/renatosgk/output/snake.svg" width="100%" alt="Animação da cobrinha percorrendo o gráfico de contribuições" />
+  </picture>
+</p>

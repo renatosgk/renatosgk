@@ -2,7 +2,7 @@ name: Generate snake animation
 
 on:
   schedule: # execute every 12 hours
-    - cron: "* */12 * * *"
+    - cron: "0 */12 * * *"
 
   workflow_dispatch:
 
@@ -22,7 +22,9 @@ jobs:
         uses: Platane/snk/svg-only@v3
         with:
           github_user_name: ${{ github.repository_owner }}
-          outputs: dist/snake.svg?palette=github-dark
+          outputs: |
+            dist/snake.svg?color_snake=#c8102e&color_dots=#ebebe8,#c4c4c0,#8a8a87,#4a4a48,#0f0f10
+            dist/snake-dark.svg?color_snake=#c8102e&color_dots=#1c1c1e,#4a4a48,#8a8a87,#c4c4c0,#ffffff
 
 
       - name: push snake.svg to the output branch
