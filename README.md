@@ -1,8 +1,8 @@
 <p align="center">
-  <img src="./assets/banner-agua.svg" width="100%" alt="Renato Kenji Sugaki, desenvolvedor back-end. Ilustração de um samurai diante de um sol vermelho, com carpas koi nadando em água preta." />
+  <img src="./assets/banner-samurai.svg" width="100%" alt="Renato Kenji Sugaki, engenheiro de software, back-end e dados. Ilustração de um samurai diante de um sol vermelho, com carpas koi nadando em água preta." />
 </p>
 
-Me chamo Renato Kenji, sou desenvolvedor back-end formado em Análise e Desenvolvimento de Sistemas pela FIAP. Desenvolvo em Java, C#, Python e SQL.
+Me chamo Renato Kenji, sou engenheiro de software formado em Análise e Desenvolvimento de Sistemas pela FIAP. Crio APIs com Java e C# e uso Python e SQL para trabalhar com dados.
 
 > **鯉の滝登り** · *koi no takinobori*, "a carpa que sobe a cachoeira". Na lenda, a que chega ao topo vira dragão.
 
