@@ -12,8 +12,8 @@ Me chamo Renato Kenji, sou desenvolvedor back-end formado em Análise e Desenvol
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/tecnologias-dark.svg" />
-    <img src="./assets/tecnologias-light.svg" width="100%" alt="Java, Spring, C#, .NET, Python, MySQL, Azure, Airflow, Databricks, JavaScript, HTML, CSS, Git, GitHub, Postman, IntelliJ e VS Code" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg" />
+    <img src="./assets/stack-light.svg" width="80%" alt="Java, Spring, C#, .NET, Python, MySQL, JavaScript, Azure, ServiceNow e Postman" />
   </picture>
 </p>
 
