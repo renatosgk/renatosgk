@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/banner-koi.svg" width="100%" alt="Renato Kenji Sugaki, desenvolvedor back-end. Ilustração de um samurai diante de um sol vermelho, com carpas koi nadando em água preta." />
+  <img src="./assets/banner-agua.svg" width="100%" alt="Renato Kenji Sugaki, desenvolvedor back-end. Ilustração de um samurai diante de um sol vermelho, com carpas koi nadando em água preta." />
 </p>
 
 Me chamo Renato Kenji, sou desenvolvedor back-end formado em Análise e Desenvolvimento de Sistemas pela FIAP. Desenvolvo em Java, C#, Python e SQL.
