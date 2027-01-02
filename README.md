@@ -4,6 +4,8 @@
 
 Me chamo Renato Kenji, sou engenheiro de software formado em Análise e Desenvolvimento de Sistemas pela FIAP. Crio APIs com Java e C# e uso Python e SQL para trabalhar com dados. No momento, estou estudando ServiceNow para tirar a certificação.
 
+**Meu portfólio: [renatokenji.vercel.app](https://renatokenji.vercel.app)**
+
 > **鯉の滝登り** · *koi no takinobori*, "a carpa que sobe a cachoeira". Na lenda, a que chega ao topo vira dragão.
 
 <br>
